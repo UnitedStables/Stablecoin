@@ -1,0 +1,1077 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>United Stables $U Coin | Buy $U Token | United Stables Stablecoin &amp; Staking</title>
+    <meta name="description" content="Meet $U — the most united stablecoin for everyone. Buy $U coin, explore $U token price, United Stables staking, and discover why $U is the future of stablecoins.">
+    <meta name="keywords" content="United Stables, $U Coin, $U token price, buy $U coin, United Stables stablecoin, United Stables staking, Meet $U, $U stablecoin, mint $U, DeFi stablecoin">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://unitedstables.us">
+    <meta property="og:title" content="United Stables $U Coin — The Most United Stablecoin">
+    <meta property="og:description" content="Buy $U coin, stake $U token, and explore United Stables — the next-generation stablecoin protocol.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://unitedstables.us">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: #ffffff;
+            color: #1a1a1a;
+            overflow-x: hidden;
+        }
+
+        /* Navigation */
+        .navbar {
+            position: fixed;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(0, 0, 0, 0.08);
+            border-radius: 50px;
+            padding: 12px 40px;
+            display: flex;
+            align-items: center;
+            gap: 60px;
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.06);
+        }
+
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            color: #1a1a1a;
+            font-weight: 600;
+            font-size: 16px;
+        }
+
+        .nav-logo-icon {
+            width: 32px;
+            height: 32px;
+            background: #1a1a1a;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #c9a84c;
+            font-weight: 800;
+            font-size: 18px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 40px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #1a1a1a;
+            font-size: 14px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #c9a84c;
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 120px 20px 80px;
+            overflow: hidden;
+        }
+
+        .hero-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+        }
+
+        .hero-blur-1 {
+            position: absolute;
+            top: -20%;
+            left: -10%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(201, 168, 76, 0.25) 0%, transparent 70%);
+            border-radius: 50%;
+            filter: blur(60px);
+        }
+
+        .hero-blur-2 {
+            position: absolute;
+            top: -10%;
+            right: -5%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(201, 168, 76, 0.2) 0%, transparent 70%);
+            border-radius: 50%;
+            filter: blur(80px);
+        }
+
+        .hero-blur-3 {
+            position: absolute;
+            bottom: -20%;
+            left: 20%;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(201, 168, 76, 0.15) 0%, transparent 70%);
+            border-radius: 50%;
+            filter: blur(60px);
+        }
+
+        .hero-card {
+            position: relative;
+            z-index: 1;
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(40px);
+            border: 1px solid rgba(201, 168, 76, 0.15);
+            border-radius: 32px;
+            padding: 80px 60px;
+            max-width: 900px;
+            width: 100%;
+        }
+
+        .hero h1 {
+            font-size: 72px;
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 .gold {
+            color: #c9a84c;
+        }
+
+        .hero .subtitle {
+            font-size: 22px;
+            color: #555;
+            font-weight: 400;
+            margin-bottom: 40px;
+            line-height: 1.5;
+        }
+
+        .btn-primary {
+            display: inline-block;
+            background: #1a1a1a;
+            color: #fff;
+            padding: 18px 60px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 600;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-primary:hover {
+            background: #333;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .hero-features {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            margin-top: 50px;
+        }
+
+        .hero-feature {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 15px;
+            color: #555;
+            font-weight: 500;
+        }
+
+        .hero-feature-icon {
+            width: 40px;
+            height: 40px;
+            background: rgba(201, 168, 76, 0.12);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+        }
+
+        /* Section Styles */
+        .section {
+            padding: 100px 20px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            font-size: 42px;
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 16px;
+        }
+
+        .section-title .gold {
+            color: #c9a84c;
+        }
+
+        .section-desc {
+            text-align: center;
+            font-size: 18px;
+            color: #666;
+            max-width: 650px;
+            margin: 0 auto 60px;
+            line-height: 1.7;
+        }
+
+        /* What is $U */
+        .about-section {
+            background: #fafafa;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .about-text h2 {
+            font-size: 36px;
+            font-weight: 800;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .about-text h2 .gold {
+            color: #c9a84c;
+        }
+
+        .about-text p {
+            font-size: 16px;
+            color: #555;
+            line-height: 1.8;
+            margin-bottom: 16px;
+        }
+
+        .about-visual {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .coin-display {
+            width: 300px;
+            height: 300px;
+            background: linear-gradient(135deg, #c9a84c 0%, #e8d48b 50%, #c9a84c 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 100px;
+            font-weight: 900;
+            color: #fff;
+            box-shadow: 0 20px 60px rgba(201, 168, 76, 0.3), inset 0 -5px 15px rgba(0,0,0,0.1);
+            text-shadow: 0 2px 10px rgba(0,0,0,0.2);
+            animation: float 4s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+
+        /* Features */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .feature-card {
+            background: #fff;
+            border: 1px solid rgba(0, 0, 0, 0.06);
+            border-radius: 24px;
+            padding: 40px 30px;
+            text-align: center;
+            transition: all 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+            border-color: rgba(201, 168, 76, 0.3);
+        }
+
+        .feature-icon {
+            width: 64px;
+            height: 64px;
+            background: rgba(201, 168, 76, 0.1);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 28px;
+        }
+
+        .feature-card h3 {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .feature-card p {
+            font-size: 14px;
+            color: #777;
+            line-height: 1.7;
+        }
+
+        /* Token Price Section */
+        .price-section {
+            background: #1a1a1a;
+            color: #fff;
+            border-radius: 32px;
+            margin: 0 20px;
+            padding: 80px 60px;
+            text-align: center;
+        }
+
+        .price-section .section-title {
+            color: #fff;
+        }
+
+        .price-section .section-desc {
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        .price-display {
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+
+        .price-item {
+            text-align: center;
+        }
+
+        .price-label {
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.5);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+        }
+
+        .price-value {
+            font-size: 42px;
+            font-weight: 800;
+            color: #c9a84c;
+        }
+
+        .price-value-sub {
+            font-size: 24px;
+            font-weight: 700;
+            color: #fff;
+        }
+
+        /* Staking Section */
+        .staking-section {
+            background: #fafafa;
+        }
+
+        .staking-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .staking-card {
+            background: #fff;
+            border-radius: 24px;
+            border: 1px solid rgba(0,0,0,0.06);
+            padding: 40px 30px;
+            text-align: center;
+            transition: all 0.3s;
+        }
+
+        .staking-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+        }
+
+        .staking-card .tier {
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #999;
+            margin-bottom: 10px;
+        }
+
+        .staking-card .apy {
+            font-size: 48px;
+            font-weight: 800;
+            color: #c9a84c;
+            margin-bottom: 8px;
+        }
+
+        .staking-card .apy-label {
+            font-size: 14px;
+            color: #999;
+            margin-bottom: 20px;
+        }
+
+        .staking-card .details {
+            font-size: 14px;
+            color: #666;
+            line-height: 2;
+        }
+
+        /* How to Buy */
+        .steps-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+        }
+
+        .step-card {
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        .step-number {
+            width: 50px;
+            height: 50px;
+            background: #c9a84c;
+            color: #fff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            font-weight: 800;
+            margin: 0 auto 20px;
+        }
+
+        .step-card h3 {
+            font-size: 17px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .step-card p {
+            font-size: 14px;
+            color: #777;
+            line-height: 1.7;
+        }
+
+        /* SEO Content Section */
+        .seo-section {
+            background: #fff;
+        }
+
+        .seo-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .seo-content h2 {
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 16px;
+            margin-top: 40px;
+        }
+
+        .seo-content h2:first-child {
+            margin-top: 0;
+        }
+
+        .seo-content h2 .gold {
+            color: #c9a84c;
+        }
+
+        .seo-content p {
+            font-size: 16px;
+            color: #555;
+            line-height: 1.9;
+            margin-bottom: 16px;
+        }
+
+        .seo-content ul {
+            list-style: none;
+            margin-bottom: 16px;
+        }
+
+        .seo-content ul li {
+            font-size: 16px;
+            color: #555;
+            line-height: 2;
+            padding-left: 24px;
+            position: relative;
+        }
+
+        .seo-content ul li::before {
+            content: '✦';
+            position: absolute;
+            left: 0;
+            color: #c9a84c;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            text-align: center;
+            padding: 100px 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-section::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(201, 168, 76, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .cta-section h2 {
+            font-size: 48px;
+            font-weight: 800;
+            margin-bottom: 16px;
+            position: relative;
+        }
+
+        .cta-section p {
+            font-size: 18px;
+            color: #666;
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        .btn-gold {
+            display: inline-block;
+            background: linear-gradient(135deg, #c9a84c, #e8d48b);
+            color: #1a1a1a;
+            padding: 18px 60px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 700;
+            transition: all 0.3s;
+            position: relative;
+        }
+
+        .btn-gold:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(201, 168, 76, 0.3);
+        }
+
+        /* Footer */
+        .footer {
+            background: #1a1a1a;
+            color: #fff;
+            padding: 60px 20px 30px;
+        }
+
+        .footer-content {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-brand .footer-logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 16px;
+        }
+
+        .footer-brand .footer-logo-icon {
+            width: 36px;
+            height: 36px;
+            background: #c9a84c;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-weight: 800;
+            font-size: 18px;
+        }
+
+        .footer-brand .footer-logo-text {
+            font-weight: 700;
+            font-size: 18px;
+        }
+
+        .footer-brand p {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.5);
+            line-height: 1.7;
+        }
+
+        .footer-col h4 {
+            font-size: 14px;
+            font-weight: 700;
+            margin-bottom: 16px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .footer-col a {
+            display: block;
+            color: rgba(255, 255, 255, 0.5);
+            text-decoration: none;
+            font-size: 14px;
+            margin-bottom: 10px;
+            transition: color 0.3s;
+        }
+
+        .footer-col a:hover {
+            color: #c9a84c;
+        }
+
+        .footer-bottom {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: center;
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.3);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .navbar {
+                padding: 10px 20px;
+                gap: 20px;
+            }
+
+            .nav-links {
+                gap: 20px;
+            }
+
+            .hero h1 {
+                font-size: 40px;
+            }
+
+            .hero .subtitle {
+                font-size: 17px;
+            }
+
+            .hero-card {
+                padding: 50px 25px;
+            }
+
+            .hero-features {
+                flex-direction: column;
+                align-items: center;
+                gap: 20px;
+            }
+
+            .about-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .features-grid,
+            .staking-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .steps-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .price-section {
+                padding: 50px 25px;
+                margin: 0 10px;
+                border-radius: 20px;
+            }
+
+            .price-display {
+                gap: 30px;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+
+            .section-title {
+                font-size: 30px;
+            }
+
+            .cta-section h2 {
+                font-size: 32px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .steps-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            .coin-display {
+                width: 200px;
+                height: 200px;
+                font-size: 64px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="https://unitedstables.us" class="nav-logo">
+            <div class="nav-logo-icon">U</div>
+            <span>United Stables</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About $U</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#staking">Staking</a></li>
+            <li><a href="#buy">Buy $U</a></li>
+            <li><a href="https://unitedstables.us" target="_blank">Get in Touch</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="hero-blur-1"></div>
+            <div class="hero-blur-2"></div>
+            <div class="hero-blur-3"></div>
+        </div>
+        <div class="hero-card">
+            <h1>Meet <span class="gold">$U</span></h1>
+            <p class="subtitle">The Most United Stablecoin for Everyone</p>
+            <a href="https://unitedstables.us" target="_blank" class="btn-primary">Meet $U</a>
+            <div class="hero-features">
+                <div class="hero-feature">
+                    <div class="hero-feature-icon">💧</div>
+                    <span>Fluid</span>
+                </div>
+                <div class="hero-feature">
+                    <div class="hero-feature-icon">🤝</div>
+                    <span>United</span>
+                </div>
+                <div class="hero-feature">
+                    <div class="hero-feature-icon">🌍</div>
+                    <span>Inclusive</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What is $U Section -->
+    <section class="section about-section" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2>What Is <span class="gold">United Stables $U Coin</span>?</h2>
+                    <p>United Stables $U Coin is a next-generation stablecoin designed to unify decentralized finance under a single, reliable, and accessible digital asset. The $U token is pegged to stable reserves, ensuring price consistency and minimal volatility for everyday transactions, trading, and long-term holding.</p>
+                    <p>Unlike traditional stablecoins that rely on a single collateral model, United Stables takes an innovative multi-asset approach, combining the best elements of fiat-backed, crypto-backed, and algorithmic stability mechanisms. This makes $U one of the most resilient and trustworthy stablecoins on the market today.</p>
+                    <p>Whether you're a DeFi veteran or just entering the world of cryptocurrency, $U is built for you — fluid, united, and inclusive.</p>
+                </div>
+                <div class="about-visual">
+                    <div class="coin-display">$U</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section" id="features">
+        <div class="container">
+            <h2 class="section-title">Why Choose <span class="gold">$U</span>?</h2>
+            <p class="section-desc">United Stables $U Coin combines stability, transparency, and innovation to create the ultimate stablecoin experience.</p>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🛡️</div>
+                    <h3>Rock-Solid Stability</h3>
+                    <p>The $U token price is engineered for consistency. Multi-layered collateral reserves and advanced algorithmic mechanisms ensure $U maintains its peg at all times, even during extreme market conditions.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Lightning-Fast Transactions</h3>
+                    <p>Send and receive $U coin anywhere in the world in seconds with near-zero fees. Built on high-performance blockchain infrastructure for maximum speed and efficiency.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Fully Transparent</h3>
+                    <p>Every $U coin is backed by verifiable reserves. On-chain attestations and regular audits ensure complete transparency, so you always know your assets are secure.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌐</div>
+                    <h3>Cross-Chain Compatible</h3>
+                    <p>Use $U across multiple blockchain networks seamlessly. United Stables is built with interoperability at its core, connecting Ethereum, BNB Chain, and more.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📈</div>
+                    <h3>Earn With Staking</h3>
+                    <p>United Stables staking lets you earn passive rewards simply by holding $U. Stake your tokens and watch your portfolio grow with competitive APY rates.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🏛️</div>
+                    <h3>Community Governed</h3>
+                    <p>$U holders have a voice. Participate in governance proposals and shape the future of United Stables through decentralized community decision-making.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Token Price Section -->
+    <section class="section" id="price">
+        <div class="price-section">
+            <h2 class="section-title"><span class="gold">$U</span> Token Price</h2>
+            <p class="section-desc">Real-time metrics for the United Stables $U coin. Stability you can count on.</p>
+            <div class="price-display">
+                <div class="price-item">
+                    <div class="price-label">Current Price</div>
+                    <div class="price-value">$1.00</div>
+                </div>
+                <div class="price-item">
+                    <div class="price-label">24h Change</div>
+                    <div class="price-value-sub" style="color: #4caf50;">+0.00%</div>
+                </div>
+                <div class="price-item">
+                    <div class="price-label">Market Cap</div>
+                    <div class="price-value-sub">Growing</div>
+                </div>
+                <div class="price-item">
+                    <div class="price-label">Peg Stability</div>
+                    <div class="price-value-sub" style="color: #c9a84c;">99.99%</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Staking Section -->
+    <section class="section staking-section" id="staking">
+        <div class="container">
+            <h2 class="section-title">United Stables <span class="gold">Staking</span></h2>
+            <p class="section-desc">Earn passive income by staking your $U coins. Choose a plan that fits your goals and start earning today.</p>
+            <div class="staking-grid">
+                <div class="staking-card">
+                    <div class="tier">Flexible</div>
+                    <div class="apy">5%</div>
+                    <div class="apy-label">Annual Yield</div>
+                    <div class="details">
+                        No lock-up period<br>
+                        Withdraw anytime<br>
+                        Daily reward distribution<br>
+                        Minimum: 100 $U
+                    </div>
+                </div>
+                <div class="staking-card" style="border-color: rgba(201, 168, 76, 0.3);">
+                    <div class="tier">⭐ Popular</div>
+                    <div class="apy">10%</div>
+                    <div class="apy-label">Annual Yield</div>
+                    <div class="details">
+                        90-day lock-up<br>
+                        Auto-compounding<br>
+                        Daily reward distribution<br>
+                        Minimum: 500 $U
+                    </div>
+                </div>
+                <div class="staking-card">
+                    <div class="tier">Premium</div>
+                    <div class="apy">15%</div>
+                    <div class="apy-label">Annual Yield</div>
+                    <div class="details">
+                        365-day lock-up<br>
+                        Maximum returns<br>
+                        Priority governance rights<br>
+                        Minimum: 1,000 $U
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How to Buy Section -->
+    <section class="section" id="buy">
+        <div class="container">
+            <h2 class="section-title">How to Buy <span class="gold">$U Coin</span></h2>
+            <p class="section-desc">Getting started with United Stables is easy. Follow these simple steps to buy $U coin and join the future of stablecoins.</p>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <h3>Set Up a Wallet</h3>
+                    <p>Download a compatible Web3 wallet like MetaMask, Trust Wallet, or Coinbase Wallet to store your $U coins securely.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <h3>Get Base Currency</h3>
+                    <p>Purchase ETH, USDT, or USDC on any major exchange. You'll use these to buy $U coin through the United Stables platform.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <h3>Mint or Swap $U</h3>
+                    <p>Visit unitedstables.us and use the mint function to convert your stablecoins directly into $U, or swap on supported DEXs.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">4</div>
+                    <h3>Hold or Stake</h3>
+                    <p>Keep your $U for stable value storage, use it in DeFi, or stake it to earn passive income with United Stables staking.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEO Content Section -->
+    <section class="section seo-section" id="learn">
+        <div class="container">
+            <div class="seo-content">
+                <h2>The Complete Guide to <span class="gold">United Stables $U Coin</span></h2>
+                <p>United Stables $U Coin represents a paradigm shift in the stablecoin ecosystem. As the cryptocurrency market continues to mature, the demand for stable, reliable, and transparent digital assets has never been higher. The $U token answers this demand by offering a stablecoin that is not only pegged to a stable value but also designed for maximum utility across the decentralized finance landscape.</p>
+
+                <p>The United Stables protocol was created with a clear mission: to provide everyone — from seasoned crypto traders to first-time users — with a stablecoin that is truly fluid, united, and inclusive. The $U stablecoin achieves this through an innovative hybrid collateral model that combines the security of fiat-backed reserves with the decentralization benefits of crypto-native assets.</p>
+
+                <h2>Understanding <span class="gold">$U Token Price</span> Stability</h2>
+                <p>One of the most critical aspects of any stablecoin is its ability to maintain a consistent price. The $U token price is engineered to remain at $1.00 through a combination of over-collateralization, algorithmic supply adjustments, and real-time market-making mechanisms. This multi-pronged approach ensures that even during periods of extreme market volatility, the $U token price remains stable and predictable.</p>
+
+                <p>The protocol utilizes advanced oracle networks to constantly monitor the $U token price across all supported exchanges and liquidity pools. When minor deviations occur, automated arbitrage incentives quickly restore the peg, making $U one of the most tightly pegged stablecoins available in the market. For traders and investors, this reliability means they can always trust the $U token price as a safe harbor during turbulent market conditions.</p>
+
+                <h2>How to <span class="gold">Buy $U Coin</span></h2>
+                <p>To buy $U coin, users have several convenient options. The primary method is through the official United Stables platform at unitedstables.us, where users can mint new $U tokens by depositing supported collateral assets. This direct minting process ensures you receive $U at the exact peg price with minimal slippage.</p>
+
+                <p>Additionally, you can buy $U coin on various decentralized exchanges (DEXs) where $U liquidity pools are available. Whether you prefer Uniswap, SushiSwap, or other popular DEX platforms, $U coin is readily accessible. The process to buy $U coin is designed to be as simple as possible:</p>
+
+                <ul>
+                    <li>Connect your Web3 wallet to the United Stables platform or a supported DEX</li>
+                    <li>Select the amount of $U you wish to purchase</li>
+                    <li>Approve the transaction and confirm in your wallet</li>
+                    <li>Receive $U coins directly in your wallet within seconds</li>
+                </ul>
+
+                <h2>The <span class="gold">United Stables Stablecoin</span> Ecosystem</h2>
+                <p>The United Stables stablecoin is more than just a digital dollar — it's the foundation of an entire ecosystem designed for modern decentralized finance. The United Stables stablecoin can be used for peer-to-peer payments, cross-border remittances, DeFi lending and borrowing, liquidity provision, and much more.</p>
+
+                <p>What sets the United Stables stablecoin apart from competitors like USDT, USDC, and DAI is its commitment to being truly united — meaning it aggregates the best features from multiple stablecoin models while eliminating their individual weaknesses. The United Stables stablecoin offers the regulatory compliance of centralized stablecoins combined with the censorship resistance and transparency of decentralized alternatives.</p>
+
+                <p>The ecosystem around the United Stables stablecoin continues to grow, with new partnerships, integrations, and use cases being added regularly. From payment processors to DeFi protocols, the $U stablecoin is becoming an essential building block of the Web3 economy.</p>
+
+                <h2>Maximizing Returns with <span class="gold">United Stables Staking</span></h2>
+                <p>United Stables staking is one of the most attractive features of the $U ecosystem. By staking your $U coins, you contribute to the protocol's security and liquidity while earning competitive yields in return. United Stables staking is designed to be accessible to everyone, with flexible plans that cater to both short-term and long-term holders.</p>
+
+                <p>The United Stables staking mechanism works by directing staked $U tokens toward productive DeFi strategies, including lending, liquidity provision, and yield farming. The returns generated from these activities are distributed back to stakers proportionally, creating a sustainable and transparent yield-generation model.</p>
+
+                <p>With United Stables staking, you can earn between 5% and 15% APY depending on your chosen lock-up period. The longer you commit your $U coins to staking, the higher your rewards — incentivizing long-term participation and strengthening the overall protocol. All staking rewards are distributed daily and can be compounded automatically for maximum growth.</p>
+
+                <h2><span class="gold">Meet $U</span> — The Future of Stable Digital Money</h2>
+                <p>When we say "Meet $U," we're inviting you to discover a new standard in digital finance. The $U coin isn't just another stablecoin — it's a movement toward a more inclusive, transparent, and efficient financial system. Meet $U and experience what it means to have a digital currency that truly works for you.</p>
+
+                <p>The United Stables team is dedicated to continuous innovation, regularly releasing protocol upgrades, expanding cross-chain compatibility, and building new features that enhance the $U experience. From institutional-grade security to user-friendly interfaces, every aspect of United Stables is designed with the user in mind.</p>
+
+                <p>Whether you're looking to preserve your wealth with a stable digital asset, earn passive income through staking, or participate in the governance of a cutting-edge protocol, $U has everything you need. Meet $U today and join thousands of users who have already made United Stables their stablecoin of choice.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <h2>Ready to <span class="gold">Meet $U</span>?</h2>
+        <p>Join the future of stablecoins. Buy $U coin, stake, and earn — all in one place.</p>
+        <a href="https://unitedstables.us" target="_blank" class="btn-gold">Meet $U →</a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="footer-logo">
+                    <div class="footer-logo-icon">U</div>
+                    <span class="footer-logo-text">United Stables</span>
+                </div>
+                <p>The most united stablecoin for everyone. Fluid, united, and inclusive — $U is built for the future of decentralized finance.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Protocol</h4>
+                <a href="https://unitedstables.us" target="_blank">Mint $U</a>
+                <a href="#staking">Staking</a>
+                <a href="#price">$U Token Price</a>
+                <a href="#features">Features</a>
+            </div>
+            <div class="footer-col">
+                <h4>Learn</h4>
+                <a href="#about">What is $U?</a>
+                <a href="#buy">How to Buy $U</a>
+                <a href="#learn">Documentation</a>
+                <a href="#">FAQ</a>
+            </div>
+            <div class="footer-col">
+                <h4>Community</h4>
+                <a href="#">Twitter / X</a>
+                <a href="#">Discord</a>
+                <a href="#">Telegram</a>
+                <a href="https://unitedstables.us" target="_blank">Website</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&amp;copy; 2025 United Stables. All rights reserved. $U Coin — The Most United Stablecoin for Everyone.</p>
+        </div>
+    </footer>
+
+    <!-- Structured Data for SEO -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": "United Stables $U Coin",
+        "description": "Meet $U — the most united stablecoin for everyone. Buy $U coin, explore $U token price, and discover United Stables staking opportunities.",
+        "url": "https://unitedstables.us",
+        "mainEntity": {
+            "@type": "FinancialProduct",
+            "name": "$U Coin",
+            "description": "United Stables $U is a next-generation stablecoin designed for stability, transparency, and inclusivity in decentralized finance.",
+            "provider": {
+                "@type": "Organization",
+                "name": "United Stables",
+                "url": "https://unitedstables.us"
+            }
+        }
+    }
+    </script>
+
+</body>
+</html>
